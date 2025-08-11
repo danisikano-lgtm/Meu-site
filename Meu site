@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Danila Dantas Sikano - Produtos do Japão</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;600&display=swap');
+
+  /* Reset e básico */
+  * {
+    margin: 0; padding: 0; box-sizing: border-box;
+  }
+  body {
+    font-family: 'Inter', sans-serif;
+    background: #f9f9f9;
+    color: #222;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+  }
+  a {
+    color: #0066cc;
+    text-decoration: none;
+    transition: color 0.3s ease;
+  }
+  a:hover {
+    color: #004999;
+  }
+
+  header {
+    background: #fff;
+    padding: 1.5rem 2rem;
+    box-shadow: 0 2px 5px rgb(0 0 0 / 0.05);
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    animation: slideDown 0.7s ease forwards;
+  }
+  @keyframes slideDown {
+    from {opacity: 0; transform: translateY(-20px);}
+    to {opacity: 1; transform: translateY(0);}
+  }
+
+  header h1 {
+    font-weight: 600;
+    font-size: 1.8rem;
+    letter-spacing: 0.04em;
+  }
+  header p {
+    font-weight: 300;
+    font-size: 1rem;
+    color: #555;
+    margin-top: 4px;
+  }
+
+  main {
+    flex: 1;
+    max-width: 900px;
+    margin: 2rem auto 4rem auto;
+    padding: 0 1rem;
+  }
+
+  section {
+    margin-bottom: 3.5rem;
+    opacity: 0;
+    transform: translateY(20px);
+    animation: fadeInUp 0.8s forwards;
+  }
+  section:nth-child(1) {animation-delay: 0.3s;}
+  section:nth-child(2) {animation-delay: 0.6s;}
+  section:nth-child(3) {animation-delay: 0.9s;}
+  section:nth-child(4) {animation-delay: 1.2s;}
+
+  @keyframes fadeInUp {
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  h2 {
+    font-weight: 600;
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+    border-left: 4px solid #0066cc;
+    padding-left: 0.5rem;
+  }
+
+  p {
+    line-height: 1.5;
+    color: #444;
+  }
+
+  /* Produtos */
+  .products-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(200px,1fr));
+    gap: 1.8rem;
+  }
+  .product-card {
+    background: #fff;
+    border-radius: 10px;
+    padding: 1rem 1.2rem;
+    box-shadow: 0 6px 12px rgb(0 0 0 / 0.06);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    cursor: default;
+  }
+  .product-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 24px rgb(0 0 0 / 0.12);
+  }
+  .product-name {
+    font-weight: 600;
+    font-size: 1.2rem;
+    margin-bottom: 0.4rem;
+    color: #0066cc;
+  }
+  .product-desc {
+    font-weight: 300;
+    font-size: 0.9rem;
+    color: #666;
+  }
+
+  /* Contato */
+  form {
+    max-width: 500px;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+  }
+  input, textarea {
+    font-family: 'Inter', sans-serif;
+    padding: 0.8rem 1rem;
+    border: 1.5px solid #ccc;
+    border-radius: 6px;
+    font-size: 1rem;
+    transition: border-color 0.3s ease;
+  }
+  input:focus, textarea:focus {
+    outline: none;
+    border-color: #0066cc;
+  }
+  textarea {
+    resize: vertical;
+    min-height: 100px;
+  }
+  button {
+    background: #0066cc;
+    color: white;
+    font-weight: 600;
+    border: none;
+    padding: 0.85rem 1.2rem;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 1rem;
+    transition: background 0.3s ease;
+  }
+  button:hover {
+    background: #004999;
+  }
+
+  /* Rodapé */
+  footer {
+    background: #fff;
+    text-align: center;
+    padding: 1rem 0;
+    font-size: 0.9rem;
+    color: #888;
+    border-top: 1px solid #eee;
+  }
+
+  /* Redes sociais */
+  .social-links {
+    margin-top: 0.6rem;
+  }
+  .social-links a {
+    margin-right: 1.2rem;
+    font-size: 1.3rem;
+    color: #0066cc;
+  }
+  .social-links a:last-child {
+    margin-right: 0;
+  }
+
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Danila Dantas Sikano</h1>
+  <p>Produtos direto do Japão</p>
+</header>
+
+<main>
+
+  <section>
+    <h2>Bem-vindo(a)</h2>
+    <p>Olá! Sou Danila e trago para você os melhores produtos direto do Japão, com qualidade, rapidez e segurança.</p>
+  </section>
+
+  <section>
+    <h2>Minha Loja</h2>
+    <p>Oferecemos uma seleção exclusiva de itens autênticos do Japão, desde artigos de beleza até utensílios do dia a dia, para você desfrutar do melhor que esse país incrível tem a oferecer.</p>
+  </section>
+
+  <section>
+    <h2>Produtos em Destaque</h2>
+    <div class="products-list">
+      <div class="product-card">
+        <div class="product-name">Cosméticos Japoneses</div>
+        <div class="product-desc">Skincare e maquiagem de alta qualidade, com fórmulas inovadoras e ingredientes naturais.</div>
+      </div>
+      <div class="product-card">
+        <div class="product-name">Chás Tradicionais</div>
+        <div class="product-desc">Variedades de chás japoneses, como matcha, sencha e hojicha, para seu bem-estar diário.</div>
+      </div>
+      <div class="product-card">
+        <div class="product-name">Utensílios de Cozinha</div>
+        <div class="product-desc">Facilite sua rotina com nossos utensílios funcionais e design moderno.</div>
+      </div>
+      <div class="product-card">
+        <div class="product-name">Kimonos e Acessórios</div>
+        <div class="product-desc">Peças autênticas e com estilo para quem ama a cultura japonesa.</div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Contato</h2>
+    <form id="contactForm" onsubmit="return handleSubmit(event)">
+      <input type="text" name="name" placeholder="Seu nome" required />
+      <input type="email" name="email" placeholder="Seu e-mail" required />
+      <textarea name="message" placeholder="Sua mensagem" required></textarea>
+      <button type="submit">Enviar</button>
+    </form>
+    <div class="social-links" aria-label="Redes sociais">
+      <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Instagram">Instagram</a> |
+      <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" aria-label="Facebook">Facebook</a> |
+      <a href="https://wa.me/5511999999999" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">WhatsApp</a>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  &copy; 2025 Danila Dantas Sikano. Todos os direitos reservados.
+</footer>
+
+<script>
+  function handleSubmit(event) {
+    event.preventDefault();
+    alert('Mensagem enviada! Obrigada pelo contato, entrarei em contato em breve.');
+    event.target.reset();
+    return false;
+  }
+</script>
+
+</body>
+</html>
